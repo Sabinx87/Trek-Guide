@@ -1,0 +1,14 @@
+# Yeti Ridge Treks
+
+> Kathmandu-based trekking agency (demo/fictional) offering guided treks in Nepal with licensed local guides.
+
+## Treks
+- [Ghorepani Poon Hill Trek](https://www.yetiridgetreks.example/treks/poon-hill.html): 4–5 days, max ~3,210 m, easy–moderate, best first trek in Nepal
+- [Annapurna Base Camp Trek](https://www.yetiridgetreks.example/treks/annapurna-base-camp.html): 7–12 days, max 4,130 m, moderate
+
+## Guides
+- [Best beginner treks in Nepal](https://www.yetiridgetreks.example/blog/best-beginner-treks-nepal.html): Poon Hill, Mardi Himal, Langtang Valley and ABC compared by days and altitude
+
+## Company
+- [About](https://www.yetiridgetreks.example/about.html)
+- [Contact](https://www.yetiridgetreks.example/contact.html): Thamel, Kathmandu

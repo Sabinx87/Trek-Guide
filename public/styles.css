@@ -1,0 +1,91 @@
+/* Yeti Ridge Treks — demo site styles */
+:root {
+  --ink: #1d2733;
+  --muted: #5b6776;
+  --accent: #1f6f5c;
+  --accent-dark: #164f42;
+  --bg: #ffffff;
+  --soft: #f2f6f4;
+  --line: #dde4e1;
+  --max: 1080px;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+  line-height: 1.65;
+  font-size: 17px;
+}
+img { max-width: 100%; height: auto; display: block; }
+a { color: var(--accent); }
+a:hover { color: var(--accent-dark); }
+.wrap { max-width: var(--max); margin: 0 auto; padding: 0 20px; }
+
+/* Header */
+.site-header { border-bottom: 1px solid var(--line); background: #fff; position: sticky; top: 0; z-index: 10; }
+.site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 64px; flex-wrap: wrap; }
+.logo { font-weight: 800; font-size: 1.2rem; color: var(--ink); text-decoration: none; letter-spacing: -0.01em; }
+.logo span { color: var(--accent); }
+nav ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 18px; flex-wrap: wrap; }
+nav a { text-decoration: none; color: var(--ink); font-weight: 500; font-size: 0.95rem; }
+nav a:hover, nav a[aria-current="page"] { color: var(--accent); }
+
+/* Demo banner */
+.demo-banner { background: #fff6dc; color: #6b5200; font-size: 0.85rem; text-align: center; padding: 6px 12px; }
+
+/* Hero */
+.hero { background: linear-gradient(135deg, #e7f1ed 0%, #f7faf9 100%); padding: 64px 0 56px; }
+.hero h1 { font-size: clamp(1.9rem, 4vw, 2.8rem); line-height: 1.15; margin: 0 0 14px; letter-spacing: -0.02em; max-width: 760px; }
+.hero p.lead { font-size: 1.15rem; color: var(--muted); max-width: 680px; margin: 0 0 24px; }
+.btn { display: inline-block; background: var(--accent); color: #fff; padding: 12px 22px; border-radius: 8px; text-decoration: none; font-weight: 600; }
+.btn:hover { background: var(--accent-dark); color: #fff; }
+.btn.secondary { background: transparent; color: var(--accent); border: 2px solid var(--accent); margin-left: 8px; }
+
+/* Sections */
+section { padding: 48px 0; }
+section.alt { background: var(--soft); }
+h2 { font-size: 1.6rem; line-height: 1.25; margin: 0 0 14px; letter-spacing: -0.01em; }
+h3 { font-size: 1.2rem; margin: 24px 0 8px; }
+.answer { background: var(--soft); border-left: 4px solid var(--accent); padding: 14px 18px; border-radius: 6px; margin: 0 0 20px; }
+.answer p { margin: 0; }
+
+/* Cards */
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+.card { border: 1px solid var(--line); border-radius: 10px; padding: 20px; background: #fff; }
+.card h3 { margin-top: 0; }
+.card .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 10px; }
+
+/* Tables */
+.table-wrap { overflow-x: auto; margin: 16px 0 24px; }
+table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
+th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { background: var(--soft); font-weight: 600; }
+caption { text-align: left; font-weight: 600; padding-bottom: 8px; }
+
+/* Article */
+article { max-width: 760px; }
+.breadcrumb { font-size: 0.88rem; color: var(--muted); padding-top: 22px; }
+.breadcrumb a { color: var(--muted); }
+.byline { color: var(--muted); font-size: 0.92rem; margin-bottom: 20px; }
+blockquote { margin: 20px 0; padding: 12px 18px; border-left: 4px solid var(--line); color: #34404d; background: #fafbfb; }
+blockquote footer { font-size: 0.88rem; color: var(--muted); margin-top: 6px; }
+.key-facts { border: 1px solid var(--line); border-radius: 10px; padding: 16px 20px; margin: 20px 0; }
+.key-facts h2 { font-size: 1.15rem; margin-bottom: 6px; }
+.key-facts ul { margin: 0; padding-left: 20px; }
+.sources { font-size: 0.92rem; }
+.faq details { border-bottom: 1px solid var(--line); padding: 12px 0; }
+.faq summary { font-weight: 600; cursor: pointer; }
+
+/* Footer */
+.site-footer { background: #17201c; color: #c9d3cf; padding: 36px 0; font-size: 0.92rem; margin-top: 40px; }
+.site-footer a { color: #e3ece8; }
+.site-footer .grid { gap: 28px; }
+.site-footer h2 { color: #fff; font-size: 1rem; }
+
+@media (max-width: 600px) {
+  body { font-size: 16px; }
+  .btn.secondary { margin: 10px 0 0; }
+}

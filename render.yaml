@@ -1,0 +1,38 @@
+# Render Blueprint: deploys the /public folder as a static site.
+# Every push to the connected branch triggers a new deploy (autoDeployTrigger: commit).
+services:
+  - type: web
+    name: yeti-ridge-treks
+    runtime: static
+    # Plain HTML site: nothing to build, so this just prints a message.
+    buildCommand: echo "Static site, no build step"
+    staticPublishPath: ./public
+    autoDeployTrigger: commit
+    headers:
+      # Make browsers re-check for new versions so updates show right after a deploy
+      - path: /*
+        name: Cache-Control
+        value: no-cache
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /*
+        name: X-Frame-Options
+        value: SAMEORIGIN
+    routes:
+      # Clean URLs: /treks/poon-hill also works (in addition to /treks/poon-hill.html)
+      - type: rewrite
+        source: /treks/poon-hill
+        destination: /treks/poon-hill.html
+      - type: rewrite
+        source: /treks/annapurna-base-camp
+        destination: /treks/annapurna-base-camp.html
+      - type: rewrite
+        source: /blog/best-beginner-treks-nepal
+        destination: /blog/best-beginner-treks-nepal.html
+      - type: rewrite
+        source: /about
+        destination: /about.html
+      - type: rewrite
+        source: /contact
+        destination: /contact.html
