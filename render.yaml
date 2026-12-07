@@ -7,7 +7,7 @@ services:
     # Plain HTML site: nothing to build, so this just prints a message.
     buildCommand: echo "Static site, no build step"
     staticPublishPath: ./public
-    autoDeployTrigger: commit
+    autoDeployTrigger: checksPass
     headers:
       # Make browsers re-check for new versions so updates show right after a deploy
       - path: /*
