@@ -1,0 +1,23 @@
+# Continuous Integration: runs the site checks on every push and pull request.
+name: Check site
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get the code
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check links, schema, SEO tags and sitemap
+        run: python tools/check_site.py
